@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "skyvillages:skyvillage",
+      "weight": 2
+    },
+    {
+      "structure": "skyarena:sky_arena",
+      "weight": 1
+    },
+    {
+      "structure": "skyarena:ice_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 915527304,
+    "spacing": 192,
+    "separation": 128,
+    "exclusion_zone": {
+      "other_set": "aether:silver_and_gold_dungeons",
+      "chunk_count": 16
+    }
+  }
+}

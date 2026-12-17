@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "skyarena:ice_arena/start_pool",
+  "size": 2,
+  "max_distance_from_center": 80,
+  "biomes": "#hbs_pack:spawns/skyarena/ice_arena",
+  "step": "top_layer_modification",
+  "start_height": {
+    "absolute": 150
+  },
+  "use_expansion_hack": false,
+  "spawn_overrides": {}
+}

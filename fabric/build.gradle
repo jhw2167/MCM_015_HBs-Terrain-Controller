@@ -27,6 +27,11 @@ dependencies {
         changing = true
     }
 
+    modImplementation ("com.holybuckets.orecluster:HBs_Ore_Cluster_and_Regen-fabric-${minecraft_version}:${orecluster_version}") {
+        transitive = false
+        changing = true
+    }
+
     modImplementation("com.simibubi.create:create-fabric:${create_fabric_version}")
     modImplementation "curse.maven:terralith-${terralith_proj_id}:${terralith_file_id}"
 

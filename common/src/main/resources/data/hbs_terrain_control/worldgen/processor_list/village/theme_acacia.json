@@ -1,0 +1,27 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "minecraft:oak_log": "minecraft:acacia_log",
+        "minecraft:oak_wood": "minecraft:acacia_wood",
+        "minecraft:stripped_oak_log": "minecraft:stripped_acacia_log",
+        "minecraft:stripped_oak_wood": "minecraft:stripped_acacia_wood",
+        "minecraft:oak_planks": "minecraft:acacia_planks",
+        "minecraft:oak_stairs": "minecraft:acacia_stairs",
+        "minecraft:oak_slab": "minecraft:acacia_slab",
+        "minecraft:oak_fence": "minecraft:acacia_fence",
+        "minecraft:oak_fence_gate": "minecraft:acacia_fence_gate",
+        "minecraft:oak_door": "minecraft:acacia_door",
+        "minecraft:oak_trapdoor": "minecraft:acacia_trapdoor",
+        "minecraft:oak_button": "minecraft:acacia_button",
+        "minecraft:oak_pressure_plate": "minecraft:acacia_pressure_plate",
+        "minecraft:oak_sign": "minecraft:acacia_sign",
+        "minecraft:oak_wall_sign": "minecraft:acacia_wall_sign",
+        "minecraft:oak_hanging_sign": "minecraft:acacia_hanging_sign",
+        "minecraft:oak_wall_hanging_sign": "minecraft:acacia_wall_hanging_sign",
+        "minecraft:oak_leaves": "minecraft:acacia_leaves"
+      }
+    }
+  ]
+}

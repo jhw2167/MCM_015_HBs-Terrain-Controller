@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 447592039,
+    "separation": 16,
+    "spacing": 70
+  },
+  "structures": [
+    {
+      "structure": "mmv:village_jungle",
+      "weight": 1
+    }
+  ]
+}

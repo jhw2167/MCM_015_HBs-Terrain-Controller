@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stony_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_hills",
+    "terralith:haze_mountain",
+    "terralith:rocky_mountains",
+    "terralith:scarlet_mountains"
+  ]
+}

@@ -45,89 +45,13 @@ import org.apache.commons.lang3.tuple.Pair;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
+import static com.holybuckets.terraincontrol.core.CaveFeatureConstants.*;
+
 public class CustomCaveFeatureManager {
 
     public enum CaveFeatureType { ANCIENT, ORE, RUBBLE, MONSTER_ROOM }
 
     public static final String CAVE_NAMESPACE = "hbs_caves";
-
-    public static final float ANY_FEATURE_CHANCE = 0.33f;
-    public static final float SURFACE_FEATURE_CHANCE = 1;// 0.33f;
-    public static final float DEEP_FEATURE_CHANCE = 1; //0.33f;
-    public static final float ANCIENT_FEATURE_CHANCE = 1; //0.25f;
-    public static final float ORE_FEATURE_CHANCE = 1; //0.5f;
-    public static final float RUBBLE_FEATURE_CHANCE = 1; //0.6f;
-    public static final float MONSTER_ROOM_FEATURE_CHANCE = 1; //0.2f;
-
-    public static final Map<CaveFeatureType, Float> FEATURE_WEIGHTS = Map.of(
-        CaveFeatureType.ANCIENT, ANCIENT_FEATURE_CHANCE,
-        CaveFeatureType.ORE, ORE_FEATURE_CHANCE,
-        CaveFeatureType.RUBBLE, RUBBLE_FEATURE_CHANCE,
-        CaveFeatureType.MONSTER_ROOM, MONSTER_ROOM_FEATURE_CHANCE
-    );
-
-    private static final List<CaveFeatureType> ALL_TYPES = List.of(CaveFeatureType.values());
-    private static final List<CaveFeatureType> ALL_SURFACE = List.of(CaveFeatureType.ANCIENT, CaveFeatureType.RUBBLE, CaveFeatureType.MONSTER_ROOM);
-    private static final Map<String, List<CaveFeatureType>> MARKER_FEATURE_NAMES = Map.of(
-        "white", ALL_TYPES,
-        "brown", ALL_SURFACE,
-        "pink", ALL_SURFACE,
-        "black", List.of(CaveFeatureType.ANCIENT, CaveFeatureType.ORE, CaveFeatureType.MONSTER_ROOM),
-        "yellow", List.of(CaveFeatureType.ANCIENT),
-        "orange", List.of(CaveFeatureType.RUBBLE),
-        "red", List.of(CaveFeatureType.MONSTER_ROOM),
-        "lime", List.of(CaveFeatureType.ORE)
-    );
-    private static final Map<String, Float> MARKER_CHANCE_NAMES = Map.of(
-        "white", ANY_FEATURE_CHANCE,
-        "brown", SURFACE_FEATURE_CHANCE,
-        "pink", SURFACE_FEATURE_CHANCE,
-        "black", DEEP_FEATURE_CHANCE,
-        "yellow", ANCIENT_FEATURE_CHANCE,
-        "orange", RUBBLE_FEATURE_CHANCE,
-        "red", MONSTER_ROOM_FEATURE_CHANCE,
-        "lime", ORE_FEATURE_CHANCE
-    );
-
-    public static final Map<CaveFeatureType, List<ResourceLocation>> FEATURE_TEMPLATES = Map.of(
-        CaveFeatureType.ANCIENT, ids("features/ancient/", "ancient_altar", "ancient_camp", "ancient_cave_drawings",
-            "ancient_den_1", "ancient_den_2", "ancient_scrap", "ancient_witch_camp"),
-        CaveFeatureType.RUBBLE, ids("features/cave_rubble/", "badlands_rubble_1", "badlands_rubble_2", "burried_rubble_1",
-            "burried_rubble_2", "cave_rubble_1", "cave_rubble_2", "cobweb_rubble_1", "cobweb_rubble_2", "desert_rubble_1",
-            "desert_rubble_2", "hard_rubble_1", "hard_rubble_2", "jungle_rubble_1", "jungle_rubble_2", "spring_rubble_1",
-            "spring_rubble_2", "wooden_rubble_1", "wooden_rubble_2"),
-        CaveFeatureType.MONSTER_ROOM, ids("features/monster_room/", "monster_room_1", "monster_room_2", "monster_room_3",
-            "monster_room_4"),
-        CaveFeatureType.ORE, List.of()
-    );
-
-    public static final Map<CaveFeatureType, Integer> FEATURE_SINK = new HashMap<>();
-    static {
-        FEATURE_SINK.put(CaveFeatureType.ANCIENT, 1);
-        FEATURE_SINK.put(CaveFeatureType.RUBBLE, 1);
-        FEATURE_SINK.put(CaveFeatureType.MONSTER_ROOM, 0);
-        FEATURE_SINK.put(CaveFeatureType.ORE, 1);
-    }
-
-    public static final Map<ResourceLocation, Rotation> FEATURE_FRONT_ROTATION = new HashMap<>();
-
-    public static final String ORE_FEATURE_SHAPE = "MOUND";
-    public static final HBUtil.TripleInt ORE_FEATURE_VOLUME = new HBUtil.TripleInt(5, 4, 5);
-    public static final float ORE_FEATURE_DENSITY = 0.7f;
-    public static final List<Block> ORE_FEATURE_BLOCKS = List.of(Blocks.COPPER_ORE, Blocks.IRON_ORE, Blocks.COAL_ORE);
-    public static final Map<Block, Block> DEEPSLATE_ORES = Map.of(
-        Blocks.COPPER_ORE, Blocks.DEEPSLATE_COPPER_ORE,
-        Blocks.IRON_ORE, Blocks.DEEPSLATE_IRON_ORE,
-        Blocks.COAL_ORE, Blocks.DEEPSLATE_COAL_ORE
-    );
-
-    public static final Map<String, List<String>> FEATURE_BIOME_WHITELIST_NAMES = new HashMap<>();
-    public static final Map<String, List<String>> FEATURE_BIOME_BLACKLIST_NAMES = new HashMap<>();
-    static {
-        List<String> desertAndBadlands = List.of("#hbs_terrain_control:has_structure/rubble_badlands", "#hbs_terrain_control:has_structure/rubble_desert");
-        FEATURE_BIOME_WHITELIST_NAMES.put(CAVE_NAMESPACE + ":features/cave_rubble/badlands_rubble_1", desertAndBadlands);
-        FEATURE_BIOME_WHITELIST_NAMES.put(CAVE_NAMESPACE + ":features/cave_rubble/badlands_rubble_2", desertAndBadlands);
-    }
 
     private static final Map<String, Set<Biome>> featureBiomeWhitelist = new HashMap<>();
     private static final Map<String, Set<Biome>> featureBiomeBlacklist = new HashMap<>();
@@ -461,12 +385,7 @@ public class CustomCaveFeatureManager {
     }
 
     private static Rotation rotationFor(Direction facing) {
-        return switch (facing) {
-            case WEST -> Rotation.CLOCKWISE_90;
-            case NORTH -> Rotation.CLOCKWISE_180;
-            case EAST -> Rotation.COUNTERCLOCKWISE_90;
-            default -> Rotation.NONE;
-        };
+        return FACING_ROTATION.getOrDefault(facing, Rotation.NONE);
     }
 
     private static Direction facingOf(BlockState state) {
@@ -494,12 +413,6 @@ public class CustomCaveFeatureManager {
     private static BoundingBox union(BoundingBox a, BoundingBox b) {
         return new BoundingBox(Math.min(a.minX(), b.minX()), Math.min(a.minY(), b.minY()), Math.min(a.minZ(), b.minZ()),
             Math.max(a.maxX(), b.maxX()), Math.max(a.maxY(), b.maxY()), Math.max(a.maxZ(), b.maxZ()));
-    }
-
-    private static List<ResourceLocation> ids(String prefix, String... names) {
-        List<ResourceLocation> list = new ArrayList<>();
-        for (String n : names) list.add(new ResourceLocation(CAVE_NAMESPACE, prefix + n));
-        return List.copyOf(list);
     }
 
 

@@ -1,10 +1,19 @@
 {
   "replace": false,
   "values": [
+    "minecraft:beach",
     "minecraft:forest",
+    "minecraft:meadow",
+    "minecraft:mushroom_fields",
     "minecraft:plains",
     "minecraft:sunflower_plains",
+    "terralith:alpine_highlands",
     "terralith:brushland",
-    "terralith:highlands"
+    "terralith:forested_highlands",
+    "terralith:gravel_beach",
+    "terralith:highlands",
+    "terralith:mirage_isles",
+    "terralith:steppe",
+    "terralith:temperate_highlands"
   ]
 }

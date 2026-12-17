@@ -1,0 +1,27 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "minecraft:oak_log": "minecraft:birch_log",
+        "minecraft:oak_wood": "minecraft:birch_wood",
+        "minecraft:stripped_oak_log": "minecraft:stripped_birch_log",
+        "minecraft:stripped_oak_wood": "minecraft:stripped_birch_wood",
+        "minecraft:oak_planks": "minecraft:birch_planks",
+        "minecraft:oak_stairs": "minecraft:birch_stairs",
+        "minecraft:oak_slab": "minecraft:birch_slab",
+        "minecraft:oak_fence": "minecraft:birch_fence",
+        "minecraft:oak_fence_gate": "minecraft:birch_fence_gate",
+        "minecraft:oak_door": "minecraft:birch_door",
+        "minecraft:oak_trapdoor": "minecraft:birch_trapdoor",
+        "minecraft:oak_button": "minecraft:birch_button",
+        "minecraft:oak_pressure_plate": "minecraft:birch_pressure_plate",
+        "minecraft:oak_sign": "minecraft:birch_sign",
+        "minecraft:oak_wall_sign": "minecraft:birch_wall_sign",
+        "minecraft:oak_hanging_sign": "minecraft:birch_hanging_sign",
+        "minecraft:oak_wall_hanging_sign": "minecraft:birch_wall_hanging_sign",
+        "minecraft:oak_leaves": "minecraft:birch_leaves"
+      }
+    }
+  ]
+}

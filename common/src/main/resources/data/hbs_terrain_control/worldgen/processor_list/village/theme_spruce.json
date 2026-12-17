@@ -1,0 +1,27 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "minecraft:oak_log": "minecraft:spruce_log",
+        "minecraft:oak_wood": "minecraft:spruce_wood",
+        "minecraft:stripped_oak_log": "minecraft:stripped_spruce_log",
+        "minecraft:stripped_oak_wood": "minecraft:stripped_spruce_wood",
+        "minecraft:oak_planks": "minecraft:spruce_planks",
+        "minecraft:oak_stairs": "minecraft:spruce_stairs",
+        "minecraft:oak_slab": "minecraft:spruce_slab",
+        "minecraft:oak_fence": "minecraft:spruce_fence",
+        "minecraft:oak_fence_gate": "minecraft:spruce_fence_gate",
+        "minecraft:oak_door": "minecraft:spruce_door",
+        "minecraft:oak_trapdoor": "minecraft:spruce_trapdoor",
+        "minecraft:oak_button": "minecraft:spruce_button",
+        "minecraft:oak_pressure_plate": "minecraft:spruce_pressure_plate",
+        "minecraft:oak_sign": "minecraft:spruce_sign",
+        "minecraft:oak_wall_sign": "minecraft:spruce_wall_sign",
+        "minecraft:oak_hanging_sign": "minecraft:spruce_hanging_sign",
+        "minecraft:oak_wall_hanging_sign": "minecraft:spruce_wall_hanging_sign",
+        "minecraft:oak_leaves": "minecraft:spruce_leaves"
+      }
+    }
+  ]
+}

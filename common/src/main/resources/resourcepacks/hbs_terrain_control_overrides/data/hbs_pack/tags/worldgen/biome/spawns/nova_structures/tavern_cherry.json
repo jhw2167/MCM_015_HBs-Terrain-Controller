@@ -1,6 +1,18 @@
 {
   "replace": false,
   "values": [
-    "minecraft:cherry_grove"
+    "minecraft:cherry_grove",
+    "minecraft:flower_forest",
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley",
+    "terralith:cloud_forest",
+    "terralith:lavender_forest",
+    "terralith:lavender_valley",
+    "terralith:moonlight_grove",
+    "terralith:moonlight_valley",
+    "terralith:sakura_grove",
+    "terralith:sakura_valley",
+    "terralith:skylands_spring",
+    "terralith:snowy_cherry_grove"
   ]
 }

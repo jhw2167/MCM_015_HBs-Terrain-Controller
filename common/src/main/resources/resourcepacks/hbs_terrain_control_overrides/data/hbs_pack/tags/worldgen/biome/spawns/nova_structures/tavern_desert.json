@@ -1,11 +1,22 @@
 {
   "replace": false,
   "values": [
+    "minecraft:badlands",
     "minecraft:desert",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "terralith:ancient_sands",
+    "terralith:bryce_canyon",
     "terralith:desert_canyon",
     "terralith:desert_oasis",
     "terralith:desert_spires",
     "terralith:lush_desert",
-    "terralith:sandstone_valley"
+    "terralith:painted_mountains",
+    "terralith:red_oasis",
+    "terralith:sandstone_valley",
+    "terralith:savanna_badlands",
+    "terralith:snowy_badlands",
+    "terralith:warped_mesa",
+    "terralith:white_mesa"
   ]
 }

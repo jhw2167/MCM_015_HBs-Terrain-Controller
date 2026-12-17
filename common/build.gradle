@@ -45,7 +45,7 @@ dependencies {
         changing = true
     }
 
-    implementation ("com.holybuckets.orecluster:HBs_Ore_Cluster_and_Regen-common-${minecraft_version}:${oreclusters_version}") {
+    implementation ("com.holybuckets.orecluster:HBs_Ore_Cluster_and_Regen-common-${minecraft_version}:${orecluster_version}") {
         changing = true
         transitive = false
     }

@@ -1,16 +1,34 @@
 {
   "replace": false,
   "values": [
+    "minecraft:jagged_peaks",
     "minecraft:old_growth_pine_taiga",
     "minecraft:old_growth_spruce_taiga",
     "minecraft:taiga",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "terralith:blooming_plateau",
     "terralith:cloud_forest",
     "terralith:forested_highlands",
+    "terralith:fractured_savanna",
+    "terralith:haze_mountain",
+    "terralith:jungle_mountains",
     "terralith:lavender_forest",
     "terralith:lavender_valley",
+    "terralith:lush_valley",
     "terralith:moonlight_grove",
     "terralith:moonlight_valley",
     "terralith:rocky_shrubland",
-    "terralith:shrubland"
+    "terralith:shield",
+    "terralith:shield_clearing",
+    "terralith:shrubland",
+    "terralith:siberian_taiga",
+    "terralith:snowy_shield",
+    "terralith:steppe",
+    "terralith:valley_clearing",
+    "terralith:windswept_spires",
+    "terralith:yellowstone",
+    "terralith:yosemite_cliffs"
   ]
 }

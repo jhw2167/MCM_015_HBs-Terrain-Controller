@@ -166,8 +166,8 @@ subprojects {
                 "balm_version_range": project.balm_version_range,
                 "foundation_version": project.foundation_version,
                 "foundation_min_version": project.foundation_min_version,
-                "oreclusters_version": project.oreclusters_version,
-                "oreclusters_min_version": project.oreclusters_min_version,
+                "orecluster_version": project.orecluster_version,
+                "orecluster_min_version": project.orecluster_min_version,
                 "create_version": project.create_version,
                 "terralith_version": project.terralith_version,
                 "towns_and_towers_version": project.towns_and_towers_version,
@@ -175,7 +175,13 @@ subprojects {
                 "smallbiometowers_version": project.smallbiometowers_version,
                 "totw_modded_version": project.totw_modded_version,
                 "cataclysm_version": project.cataclysm_version,
-                "mowziesmobs_version": project.mowziesmobs_version
+                "mowziesmobs_version": project.mowziesmobs_version,
+                "aether_version": project.aether_version,
+                "moogs_missing_villages_version": project.moogs_missing_villages_version,
+                "villagesbeyond_version": project.villagesbeyond_version,
+                "repurposed_structures_version": project.repurposed_structures_version,
+                "skyarena_version": project.skyarena_version,
+                "skyvillages_version": project.skyvillages_version
         ]
 
         filesMatching(['pack.mcmeta', 'fabric.mod.json', 'META-INF/mods.toml', '*.mixins.json']) {

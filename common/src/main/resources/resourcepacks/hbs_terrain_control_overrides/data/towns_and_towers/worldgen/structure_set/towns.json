@@ -33,10 +33,6 @@
       "weight": 5
     },
     {
-      "structure": "towns_and_towers:village_mushroom_fields",
-      "weight": 5
-    },
-    {
       "structure": "towns_and_towers:village_ocean",
       "weight": 2
     },

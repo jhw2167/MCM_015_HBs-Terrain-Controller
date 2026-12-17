@@ -1,0 +1,27 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "minecraft:oak_log": "minecraft:mangrove_log",
+        "minecraft:oak_wood": "minecraft:mangrove_wood",
+        "minecraft:stripped_oak_log": "minecraft:stripped_mangrove_log",
+        "minecraft:stripped_oak_wood": "minecraft:stripped_mangrove_wood",
+        "minecraft:oak_planks": "minecraft:mangrove_planks",
+        "minecraft:oak_stairs": "minecraft:mangrove_stairs",
+        "minecraft:oak_slab": "minecraft:mangrove_slab",
+        "minecraft:oak_fence": "minecraft:mangrove_fence",
+        "minecraft:oak_fence_gate": "minecraft:mangrove_fence_gate",
+        "minecraft:oak_door": "minecraft:mangrove_door",
+        "minecraft:oak_trapdoor": "minecraft:mangrove_trapdoor",
+        "minecraft:oak_button": "minecraft:mangrove_button",
+        "minecraft:oak_pressure_plate": "minecraft:mangrove_pressure_plate",
+        "minecraft:oak_sign": "minecraft:mangrove_sign",
+        "minecraft:oak_wall_sign": "minecraft:mangrove_wall_sign",
+        "minecraft:oak_hanging_sign": "minecraft:mangrove_hanging_sign",
+        "minecraft:oak_wall_hanging_sign": "minecraft:mangrove_wall_hanging_sign",
+        "minecraft:oak_leaves": "minecraft:mangrove_leaves"
+      }
+    }
+  ]
+}
