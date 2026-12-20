@@ -1,0 +1,17 @@
+{
+  "type": "forge:add_features",
+  "biomes": "hbs_terrain_control:sparse_sky_biome_skylands",
+  "features": [
+    "hbs_terrain_control:sparse_skylands/fis_0_feature",
+    "hbs_terrain_control:sparse_skylands/fis_1_feature",
+    "hbs_terrain_control:sparse_skylands/fis_2_feature",
+    "hbs_terrain_control:sparse_skylands/fis_3_feature",
+    "hbs_terrain_control:sparse_skylands/fis_5_feature",
+    "hbs_terrain_control:sparse_skylands/fir_0",
+    "hbs_terrain_control:sparse_skylands/fir_1",
+    "hbs_terrain_control:sparse_skylands/fir_2",
+    "hbs_terrain_control:sparse_skylands/fir_3",
+    "hbs_terrain_control:sparse_skylands/fir_4"
+  ],
+  "step": "raw_generation"
+}

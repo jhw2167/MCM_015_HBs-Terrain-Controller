@@ -3,7 +3,7 @@
   "placement": [
     {
       "type": "minecraft:rarity_filter",
-      "chance": 204
+      "chance": 306
     },
     {
       "type": "minecraft:in_square"

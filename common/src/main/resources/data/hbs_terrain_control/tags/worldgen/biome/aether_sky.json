@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbs_terrain_control:empty_sky_biome",
+    "hbs_terrain_control:sparse_sky_biome_aether",
+    "hbs_terrain_control:sparse_sky_biome_skylands"
+  ]
+}
