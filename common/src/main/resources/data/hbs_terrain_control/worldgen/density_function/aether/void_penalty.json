@@ -1,14 +1,15 @@
 {
-  "type": "minecraft:clamp",
-  "input": {
-    "type": "minecraft:mul",
-    "argument1": 10.0,
-    "argument2": {
-      "type": "minecraft:add",
-      "argument1": -0.45,
-      "argument2": "hbs_terrain_control:aether/island_mask"
-    }
-  },
-  "min": -10.0,
-  "max": 0.0
+  "type": "minecraft:range_choice",
+  "input": "hbs_terrain_control:aether/island_mask",
+  "min_inclusive": 0.6,
+  "max_exclusive": 10.0,
+  "when_in_range": 0.0,
+  "when_out_of_range": {
+    "type": "minecraft:range_choice",
+    "input": "hbs_terrain_control:aether/island_mask",
+    "min_inclusive": 0.3,
+    "max_exclusive": 0.6,
+    "when_in_range": -0.12,
+    "when_out_of_range": -10.0
+  }
 }

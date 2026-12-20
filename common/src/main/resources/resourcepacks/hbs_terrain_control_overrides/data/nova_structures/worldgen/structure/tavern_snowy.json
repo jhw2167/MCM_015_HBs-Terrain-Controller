@@ -1,7 +1,7 @@
 {
   "type": "minecraft:jigsaw",
   "start_pool": "nova_structures:tavern_start_snowy",
-  "biomes": "#hbs_pack:spawns/nova_structures/tavern_snowy",
+  "biomes": "#hbs_pack:has_structure/none",
   "project_start_to_heightmap": "WORLD_SURFACE_WG",
   "start_height": {
     "absolute": 0

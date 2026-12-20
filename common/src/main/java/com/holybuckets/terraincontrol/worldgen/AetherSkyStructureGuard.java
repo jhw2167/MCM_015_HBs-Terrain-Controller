@@ -18,8 +18,8 @@ public final class AetherSkyStructureGuard {
     public static final ResourceKey<Level> AETHER =
         ResourceKey.create(Registries.DIMENSION, new ResourceLocation("aether", "the_aether"));
     public static final Set<String> SKY_STRUCTURE_NAMESPACES = Set.of("skyarena", "skyvillages");
-    public static final double ISLAND_MASK_LAND_THRESHOLD = 0.45;
-    public static final double ISLAND_MASK_CLEARANCE = 0.6;
+    public static final double ISLAND_MASK_LAND_THRESHOLD = 0.6;
+    public static final double ISLAND_MASK_CLEARANCE = 0.05;
 
     private AetherSkyStructureGuard() {}
 
