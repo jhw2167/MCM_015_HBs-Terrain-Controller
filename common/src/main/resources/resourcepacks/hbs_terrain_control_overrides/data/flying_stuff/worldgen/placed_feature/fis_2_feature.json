@@ -1,0 +1,37 @@
+{
+  "feature": "flying_stuff:fis_2_feature",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 165
+    },
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "uniform",
+        "value": {
+          "min_inclusive": 1,
+          "max_inclusive": 1
+        }
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 54
+        },
+        "max_inclusive": {
+          "absolute": 199
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

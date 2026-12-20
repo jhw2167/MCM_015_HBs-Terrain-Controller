@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#hbs_terrain_control:skylands_sky",
+  "features": "flying_stuff:fir_3",
+  "step": "raw_generation"
+}

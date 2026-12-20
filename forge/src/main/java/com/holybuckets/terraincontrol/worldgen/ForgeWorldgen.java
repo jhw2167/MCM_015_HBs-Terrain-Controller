@@ -1,5 +1,6 @@
 package com.holybuckets.terraincontrol.worldgen;
 
+import com.holybuckets.terraincontrol.Constants;
 import com.holybuckets.terraincontrol.worldgen.carver.ModCarvers;
 import com.holybuckets.terraincontrol.worldgen.carver.PitCarverConfiguration;
 import com.holybuckets.terraincontrol.worldgen.carver.WeightedCaveConfig;
@@ -8,8 +9,10 @@ import com.holybuckets.terraincontrol.worldgen.structure.ModStructures;
 import com.holybuckets.terraincontrol.worldgen.structure.ThemedJigsawStructure;
 import com.mojang.serialization.Codec;
 import java.nio.file.Path;
+import java.util.List;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.PathPackResources;
 import net.minecraft.server.packs.repository.Pack;
@@ -21,6 +24,7 @@ import net.minecraftforge.common.world.BiomeModifier;
 import net.minecraftforge.event.AddPackFindersEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -47,6 +51,9 @@ public final class ForgeWorldgen {
     public static final RegistryObject<StructureProcessorType<BlockSwapProcessor>> BLOCK_SWAP =
         STRUCTURE_PROCESSORS.register(ModStructures.BLOCK_SWAP_ID.getPath(), () -> ModStructures.BLOCK_SWAP);
 
+    public static final List<ResourceLocation> REMOVED_OVERWORLD_REGIONS = List.of(
+        new ResourceLocation("flying_stuff", "overworld"));
+
     private ForgeWorldgen() {
     }
 
@@ -56,6 +63,29 @@ public final class ForgeWorldgen {
         STRUCTURE_TYPES.register(modBus);
         STRUCTURE_PROCESSORS.register(modBus);
         modBus.addListener(ForgeWorldgen::onAddPackFinders);
+        modBus.addListener(ForgeWorldgen::onLoadComplete);
+    }
+
+    private static void onLoadComplete(FMLLoadCompleteEvent event) {
+        if (!ModList.get().isLoaded("terrablender")) {
+            return;
+        }
+        event.enqueueWork(ForgeWorldgen::removeOverworldRegions);
+    }
+
+    private static void removeOverworldRegions() {
+        try {
+            Class<?> regionType = Class.forName("terrablender.api.RegionType");
+            Object overworld = regionType.getField("OVERWORLD").get(null);
+            var remove = Class.forName("terrablender.api.Regions")
+                .getMethod("remove", regionType, ResourceLocation.class);
+            for (ResourceLocation region : REMOVED_OVERWORLD_REGIONS) {
+                remove.invoke(null, overworld, region);
+                Constants.LOG.info("Removed TerraBlender overworld region {}", region);
+            }
+        } catch (ReflectiveOperationException e) {
+            Constants.LOG.error("Failed to remove TerraBlender overworld regions", e);
+        }
     }
 
     private static void onAddPackFinders(AddPackFindersEvent event) {

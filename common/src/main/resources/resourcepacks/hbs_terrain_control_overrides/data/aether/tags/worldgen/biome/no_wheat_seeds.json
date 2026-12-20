@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "hbs_terrain_control:empty_sky",
-    "hbs_terrain_control:sparse_sky"
+    "hbs_terrain_control:sparse_sky",
+    "#hbs_terrain_control:skylands_sky"
   ]
 }
