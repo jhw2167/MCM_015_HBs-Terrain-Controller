@@ -3,6 +3,7 @@ package com.holybuckets.terraincontrol;
 
 import com.holybuckets.foundation.event.EventRegistrar;
 import com.holybuckets.terraincontrol.config.TemplateConfig;
+import com.holybuckets.terraincontrol.core.AetherPlayerDimensionManager;
 import com.holybuckets.terraincontrol.core.CustomCaveFeatureManager;
 import net.blay09.mods.balm.api.event.server.ServerStartingEvent;
 
@@ -38,6 +39,7 @@ public class TerrainControlMain {
         EventRegistrar registrar = EventRegistrar.getInstance();
         //ChallengeBlockBehavior.init(registrar);
         CustomCaveFeatureManager.init(registrar);
+        AetherPlayerDimensionManager.init(registrar);
 
 
         //register local events
