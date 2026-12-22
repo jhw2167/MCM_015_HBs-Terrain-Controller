@@ -1,0 +1,14 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "waystones:waystone": "waystones:end_stone_waystone",
+        "minecraft:stone_bricks": "minecraft:end_stone_bricks",
+        "minecraft:stone_brick_stairs": "minecraft:end_stone_brick_stairs",
+        "minecraft:chiseled_stone_bricks": "minecraft:purpur_block",
+        "minecraft:polished_andesite": "minecraft:purpur_pillar"
+      }
+    }
+  ]
+}

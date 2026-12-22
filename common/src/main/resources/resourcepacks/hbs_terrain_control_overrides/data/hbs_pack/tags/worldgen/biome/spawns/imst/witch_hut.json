@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dark_forest",
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp",
+    "terralith:ice_marsh",
+    "terralith:orchid_swamp"
+  ]
+}

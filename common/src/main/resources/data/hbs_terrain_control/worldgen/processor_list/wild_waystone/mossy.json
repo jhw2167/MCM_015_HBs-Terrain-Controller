@@ -1,0 +1,13 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "waystones:waystone": "waystones:mossy_waystone",
+        "minecraft:stone_bricks": "minecraft:mossy_stone_bricks",
+        "minecraft:stone_brick_stairs": "minecraft:mossy_stone_brick_stairs",
+        "minecraft:polished_andesite": "minecraft:mossy_cobblestone"
+      }
+    }
+  ]
+}

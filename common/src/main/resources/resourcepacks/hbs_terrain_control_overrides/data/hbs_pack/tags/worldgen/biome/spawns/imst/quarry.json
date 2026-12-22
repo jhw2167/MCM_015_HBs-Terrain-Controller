@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:jagged_peaks",
+    "minecraft:meadow",
+    "minecraft:stony_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "terralith:emerald_peaks",
+    "terralith:granite_cliffs",
+    "terralith:mountain_steppe",
+    "terralith:rocky_mountains",
+    "terralith:scarlet_mountains",
+    "terralith:stony_spires",
+    "terralith:white_cliffs",
+    "terralith:yosemite_cliffs"
+  ]
+}

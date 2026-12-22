@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga",
+    "terralith:alpine_highlands",
+    "terralith:birch_taiga",
+    "terralith:cold_shrubland",
+    "terralith:forested_highlands",
+    "terralith:highlands",
+    "terralith:lush_valley",
+    "terralith:rocky_shrubland",
+    "terralith:shield",
+    "terralith:shield_clearing",
+    "terralith:siberian_taiga",
+    "terralith:yellowstone",
+    "terralith:yosemite_lowlands"
+  ]
+}

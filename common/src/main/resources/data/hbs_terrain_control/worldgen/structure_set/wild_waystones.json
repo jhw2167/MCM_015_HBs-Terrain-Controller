@@ -7,6 +7,18 @@
     {
       "structure": "hbs_terrain_control:wild_waystone_desert",
       "weight": 1
+    },
+    {
+      "structure": "hbs_terrain_control:wild_waystone_mossy",
+      "weight": 1
+    },
+    {
+      "structure": "hbs_terrain_control:wild_waystone_nether",
+      "weight": 1
+    },
+    {
+      "structure": "hbs_terrain_control:wild_waystone_end",
+      "weight": 1
     }
   ],
   "placement": {

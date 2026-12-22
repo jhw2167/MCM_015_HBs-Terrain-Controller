@@ -1,0 +1,5 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+slots = ["id=aether_accessory;size=0;operation=SET;use_native_gui=false", "id=aether_cape;size=0;operation=SET;use_native_gui=false", "id=aether_gloves;size=0;operation=SET;use_native_gui=false", "id=aether_pendant;size=0;operation=SET;use_native_gui=false", "id=aether_ring;size=0;operation=SET;use_native_gui=false", "id=aether_shield;size=0;operation=SET;use_native_gui=false", "id=head;size=0;operation=SET;use_native_gui=false", "id=necklace;size=0;operation=SET;use_native_gui=false", "id=rings;size=0;operation=SET;use_native_gui=false", "id=waist;size=0;operation=SET;use_native_gui=false", "id=talisman;size=0;operation=SET;use_native_gui=false", "id=hands;size=0;operation=SET;use_native_gui=false", "id=feet;size=0;operation=SET;use_native_gui=false", "id=belt;size=0;operation=SET;use_native_gui=false"]
+

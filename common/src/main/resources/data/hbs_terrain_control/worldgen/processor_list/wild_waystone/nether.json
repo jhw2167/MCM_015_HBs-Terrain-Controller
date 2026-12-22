@@ -1,0 +1,14 @@
+{
+  "processors": [
+    {
+      "processor_type": "hbs_terrain_control:block_swap",
+      "swaps": {
+        "waystones:waystone": "waystones:blackstone_waystone",
+        "minecraft:stone_bricks": "minecraft:polished_blackstone_bricks",
+        "minecraft:stone_brick_stairs": "minecraft:polished_blackstone_brick_stairs",
+        "minecraft:chiseled_stone_bricks": "minecraft:chiseled_polished_blackstone",
+        "minecraft:polished_andesite": "minecraft:polished_blackstone"
+      }
+    }
+  ]
+}

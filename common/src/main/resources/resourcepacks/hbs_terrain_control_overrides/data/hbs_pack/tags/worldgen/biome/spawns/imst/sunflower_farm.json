@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "terralith:birch_taiga",
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley",
+    "terralith:highlands",
+    "terralith:lavender_forest",
+    "terralith:steppe",
+    "terralith:temperate_highlands",
+    "terralith:valley_clearing"
+  ]
+}

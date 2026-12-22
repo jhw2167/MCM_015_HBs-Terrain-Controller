@@ -97,6 +97,12 @@ versionRange="[${mowziesmobs_version}]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.${mod_id}]]
+modId="waystones"
+mandatory=true
+versionRange="[14.1,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
 modId="aether"
 mandatory=true
 versionRange="[${aether_version}]"

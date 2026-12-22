@@ -25,6 +25,8 @@
     {
       "id": "terralith:sandstone_valley",
       "required": false
-    }
+    },
+    "minecraft:beach",
+    "minecraft:snowy_beach"
   ]
 }

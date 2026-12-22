@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:grove",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga",
+    "minecraft:windswept_forest",
+    "terralith:alpine_grove",
+    "terralith:birch_taiga",
+    "terralith:cloud_forest",
+    "terralith:forested_highlands",
+    "terralith:lush_valley",
+    "terralith:shield",
+    "terralith:siberian_grove",
+    "terralith:siberian_taiga",
+    "terralith:snowy_shield",
+    "terralith:wintry_forest",
+    "terralith:yellowstone",
+    "terralith:yosemite_lowlands"
+  ]
+}

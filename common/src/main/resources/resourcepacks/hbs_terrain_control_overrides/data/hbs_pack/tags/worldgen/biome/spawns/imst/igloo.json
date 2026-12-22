@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:grove",
+    "minecraft:ice_spikes",
+    "minecraft:snowy_beach",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_taiga",
+    "terralith:alpha_islands_winter",
+    "terralith:glacial_chasm",
+    "terralith:siberian_grove",
+    "terralith:snowy_badlands",
+    "terralith:wintry_lowlands"
+  ]
+}

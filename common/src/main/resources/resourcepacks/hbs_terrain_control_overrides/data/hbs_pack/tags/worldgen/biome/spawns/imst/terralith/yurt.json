@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "terralith:brushland",
+    "terralith:cold_shrubland",
+    "terralith:mountain_steppe",
+    "terralith:shield_clearing",
+    "terralith:steppe",
+    "terralith:valley_clearing"
+  ]
+}

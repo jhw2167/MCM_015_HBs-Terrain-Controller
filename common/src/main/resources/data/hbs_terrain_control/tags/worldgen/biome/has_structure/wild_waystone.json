@@ -30,23 +30,7 @@
     "minecraft:frozen_peaks",
     "minecraft:jagged_peaks",
     "minecraft:stony_peaks",
-    "minecraft:beach",
-    "minecraft:snowy_beach",
     "minecraft:stony_shore",
-    "minecraft:swamp",
-    "minecraft:mangrove_swamp",
-    "minecraft:mushroom_fields",
-    "minecraft:bamboo_jungle",
-    "minecraft:jungle",
-    "minecraft:sparse_jungle",
-    {
-      "id": "#waystones:is_mushroom",
-      "required": false
-    },
-    {
-      "id": "#waystones:is_swamp",
-      "required": false
-    },
     {
       "id": "terralith:alpha_islands",
       "required": false
@@ -61,10 +45,6 @@
     },
     {
       "id": "terralith:amethyst_canyon",
-      "required": false
-    },
-    {
-      "id": "terralith:amethyst_rainforest",
       "required": false
     },
     {
@@ -97,10 +77,6 @@
     },
     {
       "id": "terralith:caldera",
-      "required": false
-    },
-    {
-      "id": "terralith:cloud_forest",
       "required": false
     },
     {
@@ -140,10 +116,6 @@
       "required": false
     },
     {
-      "id": "terralith:jungle_mountains",
-      "required": false
-    },
-    {
       "id": "terralith:lavender_forest",
       "required": false
     },
@@ -168,19 +140,11 @@
       "required": false
     },
     {
-      "id": "terralith:orchid_swamp",
-      "required": false
-    },
-    {
       "id": "terralith:painted_mountains",
       "required": false
     },
     {
       "id": "terralith:red_oasis",
-      "required": false
-    },
-    {
-      "id": "terralith:rocky_jungle",
       "required": false
     },
     {
@@ -257,10 +221,6 @@
     },
     {
       "id": "terralith:temperate_highlands",
-      "required": false
-    },
-    {
-      "id": "terralith:tropical_jungle",
       "required": false
     },
     {

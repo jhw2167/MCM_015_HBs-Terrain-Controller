@@ -35,7 +35,8 @@
         "hbs_foundation": ">=${foundation_min_version}",
         "hbs_ore_cluster_and_regen": ">=${orecluster_min_version}",
         "terralith": ">=${terralith_version}",
-        "hbs_boomseed": "*"
+        "hbs_boomseed": "*",
+        "waystones": "*"
     },
     "suggests": {
         "create": ">=${create_version}",
